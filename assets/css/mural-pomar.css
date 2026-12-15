@@ -1,0 +1,17 @@
+/* Mural com proporções originais das fotografias. */
+.mural-colunas{column-count:3;column-gap:1.25rem;margin-top:1.75rem}
+.mural-pomar .mural-card{break-inside:avoid;margin:0 0 1.25rem;border:1px solid var(--line,#d2dbcf);border-radius:.65rem;overflow:hidden;background:var(--paper,#f8f5eb)}
+.mural-card a{display:block;position:relative;color:inherit}
+.mural-card img{display:block;width:100%;height:auto;border-radius:0}
+.mural-card figcaption{margin:0;padding:.8rem 1rem;font-weight:600;color:var(--ink,#193b2d)}
+.mural-card a:focus-visible{outline:4px solid var(--green,#193b2d);outline-offset:-4px}
+.mural-zoom{position:absolute;right:.65rem;bottom:.65rem;padding:.3rem .6rem;border-radius:1rem;background:#193b2de8;color:#fff;font-size:.8rem}
+#mural-ampliado{width:min(960px,95vw);max-width:95vw;max-height:94dvh;padding:1rem;border:1px solid var(--line,#d2dbcf);border-radius:.75rem;background:var(--paper,#f8f5eb);color:var(--ink,#193b2d)}
+#mural-ampliado::backdrop{background:rgba(0,0,0,.85)}
+.mural-barra,.mural-navegacao{display:flex;align-items:center;justify-content:space-between;gap:.75rem}
+.mural-pomar button{background:var(--paper,#f8f5eb);color:var(--ink,#193b2d);border:1px solid currentColor;border-radius:.35rem;padding:.55rem .8rem;cursor:pointer}
+.mural-pomar button:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+#mural-imagem{display:block;width:100%;max-height:65vh;object-fit:contain;margin:1rem auto}
+#mural-legenda{margin:.75rem 0;line-height:1.5}
+@media(max-width:991px){.mural-colunas{column-count:2}}
+@media(max-width:575px){.mural-colunas{column-count:1}.mural-card{max-width:100%}#mural-ampliado{padding:.75rem}.mural-pomar button{min-height:44px}}
